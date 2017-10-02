@@ -6,21 +6,21 @@ Java, AWS RDS, S3, CI/CD pipeline (EC2, Maven, Jenkins, GitHub, Slack), Java Per
 The project was run in an Agile environment during the period of two sprints spanning from September 18 - October 2. 
 
 Customer Functionality:
--Login/Logout
--Customer registration
--Updating Personal information
--Browse via homepage (implements a custom carousel) and single item views
--Add/Remove/Update items in a cart
--Purchase Items in a cart
--View Past orders
--Receive Email of order invoice
+- Login/Logout
+- Customer registration
+- Updating Personal information
+- Browse via homepage (implements a custom carousel) and single item views
+- Add/Remove/Update items in a cart
+- Purchase Items in a cart
+- View Past orders
+- Receive Email of order invoice
 
 Admin Functionality:
--Login/Logout
--Update Personal Information
--Add departments
--View/add/remove/edit inventory items
--Upload images for inventory items
--Add/remove discounts to an inventory item
--View quick analysis of sales and items across departments (Google Charts)
--View customers registered
+- Login/Logout
+- Update Personal Information
+- Add departments
+- View/add/remove/edit inventory items
+- Upload images for inventory items
+- Add/remove discounts to an inventory item
+- View quick analysis of sales and items across departments (Google Charts)
+- View customers registered
