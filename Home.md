@@ -6,7 +6,7 @@ Authors:
 - Will Underwood
 - Matt Prass
 - Andrew Bonds
-- Steven Leighton 
+- +1
 
 Contributors Link:
-https://github.com/sleighton95/lawmas/graphs/contributors
+https://github.com/serkae/lawmas/graphs/contributors
